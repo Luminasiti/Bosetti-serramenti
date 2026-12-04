@@ -19,6 +19,7 @@ export function ReviewsSection() {
 
           <div className="lg:col-span-5 flex items-center gap-6 lg:justify-end">
             <span className="font-display font-bold text-7xl leading-none [font-stretch:112%]">{score}</span>
+            <span className="sr-only"> su 5 · </span>
             <span className="space-y-2">
               <Stars className="size-5" label={`${score} stelle su 5`} />
               <span className="block text-ink-2">{count} recensioni su Google</span>

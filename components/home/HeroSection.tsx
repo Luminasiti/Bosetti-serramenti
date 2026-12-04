@@ -56,6 +56,7 @@ export function HeroSection() {
             className="absolute left-4 -bottom-7 md:left-8 md:-bottom-8 flex items-center gap-4 rounded-md bg-white px-5 py-3.5 shadow-card hover:shadow-lg transition-shadow"
           >
             <span className="font-display font-bold text-4xl leading-none [font-stretch:112%]">{score}</span>
+            <span className="sr-only"> su 5 · </span>
             <span className="flex flex-col gap-1">
               <Stars label={`${score} stelle su 5`} />
               <span className="text-sm text-ink-2">{count} recensioni su Google</span>

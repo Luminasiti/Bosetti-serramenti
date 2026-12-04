@@ -4,12 +4,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const steps = [
   {
     title: "Sopralluogo",
-    who: "Marco o Leonardo",
+    who: "A casa tua",
     text: "Veniamo a casa tua, prendiamo le misure e ti consigliamo. È gratis e senza impegno.",
   },
   {
     title: "Preventivo",
-    who: "Simona, in ufficio",
+    who: "Voce per voce",
     text: "Ti prepariamo un preventivo chiaro, voce per voce. Se hai dubbi, ci chiami.",
   },
   {

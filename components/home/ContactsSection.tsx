@@ -14,7 +14,7 @@ export function ContactsSection() {
             id="contatti-title"
             eyebrow="Contatti"
             title="Chiamaci, scrivici o passa in laboratorio."
-            lead="Ecco a chi rispondere per cosa, così parli subito con la persona giusta."
+            lead="Chiamaci al numero che preferisci, oppure scrivici su WhatsApp o via email."
           />
 
           <ul className="divide-y divide-alu-soft border-y border-alu-soft">
@@ -26,7 +26,7 @@ export function ContactsSection() {
                       {phone.number}
                     </span>
                     <span className="block text-[0.9375rem] text-ink-2 mt-1">
-                      <span className="font-semibold text-ink">{phone.who}</span> · {phone.callFor}
+                      {phone.label}
                     </span>
                   </span>
                   <span className="size-12 shrink-0 rounded-md border border-ink/20 flex items-center justify-center group-hover:bg-ink group-hover:text-white transition-colors">

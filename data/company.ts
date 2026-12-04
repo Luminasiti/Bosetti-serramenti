@@ -2,16 +2,8 @@ export interface PhoneContact {
   id: string;
   number: string;
   href: string;
-  who: string;
-  callFor: string;
-}
-
-export interface FamilyMember {
-  name: string;
-  role: string;
-  line: string;
-  /** Real portrait still to be shot: until then the card shows a branded placeholder. */
-  photo?: string;
+  /** Neutral, factual label (line type). Who answers which number is not confirmed: no names or roles. */
+  label: string;
 }
 
 export const companyData = {
@@ -33,28 +25,24 @@ export const companyData = {
     number: "339 3330834",
     url: "https://wa.me/393393330834?text=Ciao%2C%20vorrei%20informazioni%20per%20un%20sopralluogo%20gratuito.",
   },
-  // Who answers which number is our proposal (defect #6 in the brief): to confirm with Marco.
   phones: [
     {
-      id: "ufficio",
+      id: "fisso",
       number: "030 961983",
       href: "tel:+39030961983",
-      who: "Ufficio · Simona",
-      callFor: "Preventivi, appuntamenti e informazioni",
+      label: "Telefono fisso",
     },
     {
-      id: "marco",
+      id: "cellulare-whatsapp",
       number: "339 3330834",
       href: "tel:+393393330834",
-      who: "Marco · anche WhatsApp",
-      callFor: "Sopralluoghi e misure",
+      label: "Cellulare · anche WhatsApp",
     },
     {
-      id: "laboratorio",
+      id: "cellulare",
       number: "338 3309567",
       href: "tel:+393383309567",
-      who: "Laboratorio e montaggi",
-      callFor: "Lavori in corso e assistenza",
+      label: "Cellulare",
     },
   ] as PhoneContact[],
   hours: [
@@ -71,27 +59,4 @@ export const companyData = {
     count: 39,
     url: "https://www.google.com/maps/search/?api=1&query=Bosetti+Serramenti+Montichiari",
   },
-  // Names and roles from the brief (cited in Google reviews). Claudio's exact role to confirm.
-  family: [
-    {
-      name: "Marco",
-      role: "Titolare",
-      line: "Ha avviato il laboratorio oltre trent'anni fa. Viene lui a casa tua a prendere le misure.",
-    },
-    {
-      name: "Claudio",
-      role: "Laboratorio e montaggio",
-      line: "Taglia e assembla i profili in laboratorio, poi li monta a casa tua.",
-    },
-    {
-      name: "Leonardo",
-      role: "Sopralluoghi e montaggio",
-      line: "Con Marco fa i sopralluoghi e segue la posa, fino all'ultima regolazione.",
-    },
-    {
-      name: "Simona",
-      role: "Ufficio",
-      line: "Prepara il preventivo, ti richiama e tiene il calendario dei lavori.",
-    },
-  ] as FamilyMember[],
 };

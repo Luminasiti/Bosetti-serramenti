@@ -29,7 +29,7 @@ const services = [
 const facts = [
   { value: "30+", label: "anni di lavoro" },
   { value: "4,9", label: "stelle su Google" },
-  { value: "4", label: "di famiglia, al lavoro" },
+  { value: "39", label: "recensioni su Google" },
 ];
 
 export function AluminumWorkshopBanner() {
@@ -51,8 +51,8 @@ export function AluminumWorkshopBanner() {
                 <li key={fact.label}>
                   <span className="block font-display font-bold text-3xl md:text-4xl [font-stretch:112%]">
                     {fact.value}
-                  </span>
-                  <span className="block text-sm text-alu mt-1">{fact.label}</span>
+                  </span>{" "}
+                  <span className="block text-sm text-alu mt-1">{fact.label}</span>{" "}
                 </li>
               ))}
             </ul>

@@ -13,7 +13,7 @@ export const KNOWLEDGE_BASE: KnowledgeChunk[] = [
     title: "Chi siamo: la famiglia Bosetti",
     keywords: ["famiglia", "chi", "siete", "azienda", "storia", "anni", "marco", "claudio", "leonardo", "simona"],
     content:
-      "Bosetti Serramenti è un'impresa di famiglia a Montichiari (BS), attiva da oltre trent'anni. Marco è il titolare, i figli Claudio e Leonardo lavorano in laboratorio, ai sopralluoghi e al montaggio, Simona segue l'ufficio e i preventivi. Su Google abbiamo 4,9 stelle su 39 recensioni.",
+      "Bosetti Serramenti è un'impresa di famiglia a Montichiari (BS), attiva da oltre trent'anni. Siamo Marco, il figlio Leonardo e tutta la squadra. Su Google abbiamo 4,9 stelle su 39 recensioni.",
   },
   {
     id: "produzione",
@@ -48,7 +48,7 @@ export const KNOWLEDGE_BASE: KnowledgeChunk[] = [
     title: "Sopralluogo gratuito",
     keywords: ["sopralluogo", "gratis", "gratuito", "misure", "visita", "appuntamento", "quanto", "dura"],
     content:
-      "Il sopralluogo è gratuito e senza impegno. Leonardo o Marco vengono a casa tua, prendono le misure esatte e ti consigliano. Poi Simona prepara il preventivo voce per voce.",
+      "Il sopralluogo è gratuito e senza impegno. Veniamo a casa tua, prendiamo le misure esatte e ti consigliamo. Poi ti prepariamo il preventivo voce per voce.",
   },
   {
     id: "prezzi",

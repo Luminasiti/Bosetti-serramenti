@@ -3,7 +3,7 @@ import { BookingButton } from "@/components/booking/BookingButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { companyData } from "@/data/company";
 
-const steps = ["Scegli cosa vuoi cambiare", "Scegli giorno e ora dal calendario di Leonardo", "Ricevi la conferma via email"];
+const steps = ["Scegli cosa vuoi cambiare", "Scegli giorno e ora dal calendario", "Ricevi la conferma via email"];
 
 export function BookingSection() {
   const office = companyData.phones[0];
